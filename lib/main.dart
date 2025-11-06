@@ -161,7 +161,7 @@ class _ProductScreenState extends State<ProductScreen> {
                       style: const TextStyle(
                           fontWeight: FontWeight.bold, fontSize: 16),
                     ),
-                  )
+                  ) 
                 ],
               ),
             )
